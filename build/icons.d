@@ -1,0 +1,1 @@
+icons.o: icons.c
